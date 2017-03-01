@@ -1,2 +1,2 @@
-# Bem-vindo à wiki da linguaagem LT!
+# Bem-vindo à wiki da linguagem LT!
 
